@@ -1,0 +1,14 @@
+# IT 359 — Ethical Penetration Testing Project dependencies
+# Install with:  pip install -r requirements.txt
+# (The keylogger needs a desktop session; on a headless grader, pynput import
+#  is guarded so the rest of the package still runs.)
+
+pynput>=1.7.6          # offensive/keylogger.py — low-level keyboard listener
+psutil>=5.9.0          # defense/process_inspector.py, baseline/* — process/handle/module introspection
+python-evtx>=0.7.4     # defense/log_parser.py — parse native Windows .evtx logs
+scikit-learn>=1.3.0    # ai/* — IsolationForest + RandomForest models
+pandas>=2.0.0          # ai/* — dataset loading / handling
+numpy>=1.24.0          # ai/* — numerical sampling and vectors
+joblib>=1.3.0          # ai/* — model persistence
+tabulate>=0.9.0        # defense/* — pretty console tables (optional, degrades gracefully)
+colorama>=0.4.6        # optional — colored console output on Windows terminals
